@@ -1,0 +1,10 @@
+01|Which of the following is a DBMS software?|MS Excel|Oracle|MS Word|2
+02|What does SQL stand for?|Structured Query Language|Sequential Query Language|Simple Query Language|1
+03|Which of the following is not a type of database model?|Hierarchical|Network|Tree|3
+04|Which command is used to remove all records from a table but not the table itself?|DROP|DELETE|TRUNCATE|3
+05|Which SQL clause is used to filter the results?|WHERE|GROUP BY|ORDER BY|1
+06|Which key uniquely identifies each record in a table?|Candidate key|Foreign key|Primary key|3
+07|Which command is used to change data in a table?|UPDATE|INSERT|ALTER|1
+08|Which normal form removes transitive dependency?|1NF|2NF|3NF|3
+09|Which SQL command is used to combine rows from two or more tables?|JOIN|MERGE|UNION|1
+10|Which of the following is a DDL command?|SELECT|INSERT|CREATE|3

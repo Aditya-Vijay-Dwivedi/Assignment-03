@@ -1,0 +1,10 @@
+01|What is the output of type([])?|list|dict|tuple|1
+02|Which keyword is used to create a function in Python?|func|def|function|2
+03|Which of the following is immutable?|list|set|tuple|3
+04|Which operator is used for floor division?|/|//|%|2
+05|What does the len() function return?|Number of elements|Sum of elements|Size in bytes|1
+06|Which module is used for regular expressions in Python?|re|regex|match|1
+07|Which data type is used to represent True or False values?|int|bool|char|2
+08|What will print(2 ** 3) output?|6|8|9|2
+09|Which of the following is used to handle exceptions?|if|try|assert|2
+10|Which keyword is used to import a module?|import|include|use|1
